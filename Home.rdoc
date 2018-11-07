@@ -20,6 +20,7 @@ OPTION
        -t_login: timer used to match the login (default value 2s)
        -t_login2: timer used to match the second login (default value 2s)
        -t_cmd: timer used to match the prompt after a command has been entered (default value 20s)
+       -s_pass: timer used to wait for a response from the device after entering the password (default value 1s)
        --port: add the port to be used for each device in the ip.txt file
        --sudo: to have sudo rights on a server
        --debug: Print debug output -SH PATH Must be a path to a folder containing 2 files:
@@ -63,6 +64,3 @@ RESULT
 BUGS
        No known bugs.
 
-AUTHOR
-       hugo.allamel@hoistgroup.com
-       2018-11-06
